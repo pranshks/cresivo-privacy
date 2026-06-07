@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Cresivo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.8;
+      padding: 48px 24px 80px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #0f0f0f;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e8e8e4;
+    }
+
+    h2 {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0f0f0f;
+      margin-top: 48px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      margin-bottom: 16px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    ul {
+      margin: 0 0 16px 0;
+      padding-left: 20px;
+    }
+
+    ul li {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #0f0f0f;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-block {
+      background: #f0f0ec;
+      border-radius: 6px;
+      padding: 24px;
+      margin-top: 48px;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .contact-block strong {
+      color: #0f0f0f;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #e8e8e4;
+      margin: 48px 0 0;
+    }
+
+    .footer {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      color: #bbb;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="brand">Cresivo</div>
+
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective date: June 7, 2026 &nbsp;&middot;&nbsp; Last updated: June 7, 2026</div>
+
+    <p>
+      Cresivo is a personal habit tracking application built for Android. This Privacy Policy explains what information
+      we collect, how we use it, and how we protect it. By using Cresivo, you agree to the practices described here.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect only the information necessary to provide the app's core functionality:</p>
+    <ul>
+      <li><strong>Account information:</strong> your name, email address, and username, provided during sign-up.</li>
+      <li><strong>Preferences:</strong> timezone, week start day, default check-in time, and notification preferences.</li>
+      <li><strong>Habit data:</strong> the habits you create, their configuration, and your check-in responses (yes, no, or skipped).</li>
+      <li><strong>Device token:</strong> a Firebase Cloud Messaging (FCM) token used to send push notifications to your device. This token identifies your device, not you personally.</li>
+    </ul>
+    <p>We do not collect your location, contacts, browsing history, or any health data from your device.</p>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>Your information is used exclusively to operate the app:</p>
+    <ul>
+      <li>To create and manage your account.</li>
+      <li>To display your habits, streaks, consistency score, and dashboard.</li>
+      <li>To send push notifications for your configured habit reminders.</li>
+      <li>To calculate your weekly consistency score.</li>
+      <li>To award badges based on your habit completion history.</li>
+    </ul>
+    <p>We do not use your data for advertising, profiling, or any purpose beyond operating the features described above.</p>
+
+    <h2>3. How We Store Your Information</h2>
+    <p>
+      Your account and habit data are stored securely in a PostgreSQL database managed by
+      <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a>, hosted in the Mumbai (Asia South) region.
+      Supabase enforces row-level security, meaning each user can only access their own data.
+    </p>
+    <p>
+      All communication between the app and our servers is encrypted via HTTPS. Authentication tokens expire automatically
+      and are not stored beyond their validity period.
+    </p>
+
+    <h2>4. Push Notifications</h2>
+    <p>
+      Cresivo uses Firebase Cloud Messaging (FCM), a service provided by Google, to deliver push notifications.
+      Your FCM device token is stored on our servers solely for the purpose of sending you habit reminders
+      you have configured. You can disable notifications at any time through your device settings.
+    </p>
+
+    <h2>5. Data Sharing</h2>
+    <p>
+      We do not sell, rent, or share your personal data with third parties for commercial purposes.
+      Your data is shared only with the following infrastructure providers, which are necessary to operate the app:
+    </p>
+    <ul>
+      <li><strong>Supabase</strong> - database and authentication hosting.</li>
+      <li><strong>Railway</strong> - backend API hosting.</li>
+      <li><strong>Google Firebase</strong> - push notification delivery.</li>
+    </ul>
+    <p>
+      These providers act as data processors under our instructions and are subject to their own privacy policies and
+      data protection obligations.
+    </p>
+
+    <h2>6. Data Retention</h2>
+    <p>
+      Your data is retained for as long as your account is active. If you delete your account, your personal information
+      and habit history will be permanently deleted from our systems within 30 days. FCM tokens are deleted immediately
+      on account deletion.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Cresivo is not directed at children under the age of 13. We do not knowingly collect personal information from
+      children under 13. If you believe a child has provided us with personal information, please contact us and we will
+      delete it promptly.
+    </p>
+
+    <h2>8. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you.</li>
+      <li>Request correction of inaccurate data.</li>
+      <li>Request deletion of your account and all associated data.</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at the email address below.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the
+      top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.
+    </p>
+
+    <div class="contact-block">
+      <strong>Contact</strong><br /><br />
+      If you have any questions about this Privacy Policy or how your data is handled, you can reach us at:<br /><br />
+      <strong>Email:</strong> cresivoapp@gmail.com<br />
+      <strong>App:</strong> Cresivo - Habit Tracker (Android)
+    </div>
+
+    <hr class="divider" />
+    <div class="footer">
+      &copy; 2026 Cresivo. All rights reserved.
+    </div>
+
+  </div>
+</body>
+</html>
